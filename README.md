@@ -1,6 +1,6 @@
 # Jumbo Lifting Solutions
 
-Jumbo is a website for a crane rental and lifting solutions business. The current application is a React single-page frontend built with Vite. No backend application is implemented yet.
+Jumbo is a website for a crane rental and lifting solutions business. It is simple, neat and useful.
 
 ## Prerequisites
 
