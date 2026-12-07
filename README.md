@@ -1,6 +1,6 @@
 # Jumbo Lifting Solutions
 
-Jumbo is a crane rental and lifting solutions website. The repository contains a React 19/Vite single-page frontend and a Python 3.11+/FastAPI API backed by PostgreSQL.
+Jumbo is a website for a crane rental and lifting solutions business. It is simple, neat and useful. This repository contains a React 19/Vite single-page frontend and a Python 3.11+/FastAPI API backed by PostgreSQL.
 
 ## Project layout
 
