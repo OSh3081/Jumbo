@@ -1,16 +1,7 @@
-:root {
-  --navy: #071b4c;
-  --green: #167a31;
-  --orange: #ed4d12;
-  --ink: #152342;
-  --muted: #626c7e;
-  --line: #e3e6ea;
-  --paper: #f5f6f7;
-  --white: #ffffff;
-  --display: 'Avenir Next', 'Segoe UI', Arial, sans-serif;
-  --sans: 'Avenir Next', 'Segoe UI', Arial, sans-serif;
+@import './design-tokens.css';
 
-  font-family: var(--sans);
+:root {
+  font-family: var(--font-body);
   color: var(--ink);
   background: var(--white);
   font-synthesis: none;
@@ -19,7 +10,7 @@
   -moz-osx-font-smoothing: grayscale;
 
   font-optical-sizing: auto;
-  font-weight: 400;
+  font-weight: var(--font-weight-regular);
 }
 
 * {
@@ -35,12 +26,21 @@ html {
 body {
   min-width: 320px;
   margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
-body,
+:where(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-semibold);
+}
+
 button,
-a {
-  font-family: var(--sans);
+input,
+select,
+textarea {
+  font: inherit;
 }
 
 button,
@@ -48,15 +48,37 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
+a {
+  color: inherit;
+  text-underline-offset: 0.16em;
+  text-decoration-thickness: 0.08em;
+}
+
+button {
+  color: inherit;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid var(--color-steel-grey);
+  border-radius: var(--radius-sm);
+  color: var(--color-industrial-charcoal);
+  background: var(--color-white);
+}
+
 button:focus-visible,
-a:focus-visible {
-  outline: 3px solid var(--green);
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-brand-yellow);
   outline-offset: 3px;
 }
 
 ::selection {
-  color: var(--white);
-  background: var(--navy);
+  color: var(--color-industrial-charcoal);
+  background: var(--color-brand-yellow);
 }
 
 #root {

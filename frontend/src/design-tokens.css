@@ -1,0 +1,67 @@
+:root {
+  /* Brand palette */
+  --color-brand-yellow: #ffc400;
+  --color-industrial-charcoal: #202124;
+  --color-steel-grey: #858585;
+  --color-industrial-mist: #f3f3f1;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --font-heading: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+  --font-body: Inter, 'Segoe UI', Arial, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing scale */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Shape and elevation */
+  --radius-none: 0;
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgb(32 33 36 / 8%);
+  --shadow-md: 0 8px 24px rgb(32 33 36 / 12%);
+  --shadow-lg: 0 16px 40px rgb(32 33 36 / 16%);
+
+  /* Motion */
+  --transition-fast: 160ms ease;
+  --transition-base: 240ms ease;
+  --transition-slow: 360ms ease;
+
+  /* Layout */
+  --container-content: 76rem;
+  --container-wide: 82rem;
+  --container-gutter: 2rem;
+  /* CSS custom properties cannot be used in media-query conditions yet. */
+  --breakpoint-small: 26.25rem;
+  --breakpoint-mobile: 47.5rem;
+  --breakpoint-tablet: 63.75rem;
+
+  /* Existing page aliases: retain these until later redesign stages update sections. */
+  --navy: #071b4c;
+  --green: #167a31;
+  --orange: #ed4d12;
+  --ink: #152342;
+  --muted: #626c7e;
+  --line: #e3e6ea;
+  --paper: #f5f6f7;
+  --white: var(--color-white);
+  --display: var(--font-heading);
+  --sans: var(--font-body);
+}
